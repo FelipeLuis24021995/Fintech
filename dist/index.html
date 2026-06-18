@@ -1,0 +1,1092 @@
+<!DOCTYPE html>
+<!-- 
+  Documento HTML da página "Fintech - Metas".
+  Tudo que aparece na tela nasce dentro dessa estrutura HTML.
+  O Tailwind CSS é usado pelas classes dentro do atributo class="".
+-->
+<html lang="pt-br">
+<!-- 
+  lang="pt-br":
+  Informa ao navegador e aos leitores de tela que o idioma da página é português do Brasil.
+-->
+
+<head>
+    <!-- 
+      charset="UTF-8":
+      Permite usar acentos e caracteres especiais corretamente.
+      Exemplo: "Você", "Conquistas", "Móveis".
+    -->
+    <meta charset="UTF-8">
+
+    <!-- 
+      viewport:
+      Faz a página se adaptar melhor em telas menores.
+      width=device-width usa a largura real do dispositivo.
+      initial-scale=1.0 inicia o zoom padrão em 100%.
+    -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- 
+      title:
+      Texto que aparece na aba do navegador.
+    -->
+    <title>Fintech</title>
+
+    <!-- 
+      Link do CSS:
+      Aqui você está chamando o arquivo CSS gerado/compilado do Tailwind.
+      No seu projeto, esse arquivo precisa existir nesse caminho: ./css/styles.css
+    -->
+    <link rel="stylesheet" href="./css/styles.css">
+</head>
+
+<!-- 
+  body:
+  É o corpo da página, onde fica tudo que aparece visualmente.
+
+  bg-white:
+  Fundo branco na página inteira.
+
+  text-slate-900:
+  Cor padrão dos textos em um tom escuro de slate/cinza azulado.
+-->
+
+<body class="bg-white text-slate-900">
+
+    <!-- 
+      Container geral da aplicação.
+
+      flex:
+      Coloca os filhos lado a lado.
+      Neste caso, o aside fica na lateral e o main fica ao lado.
+
+      min-h-screen:
+      Altura mínima de 100% da tela.
+      Isso garante que o layout ocupe a tela inteira verticalmente.
+    -->
+    <div class="flex min-h-screen">
+
+        <!-- ========================= -->
+        <!-- MENU LATERAL / SIDEBAR -->
+        <!-- ========================= -->
+
+        <!-- 
+          aside:
+          Tag semântica usada para conteúdo lateral, como menus.
+
+          w-64:
+          Define largura fixa do menu lateral.
+          No Tailwind, w-64 equivale a 16rem, geralmente 256px.
+
+          min-h-screen:
+          Altura mínima igual à altura da tela.
+
+          bg-white:
+          Fundo branco.
+
+          border-r:
+          Adiciona borda do lado direito.
+
+          border-slate-200:
+          Define a cor da borda.
+
+          flex:
+          Ativa flexbox dentro do menu.
+
+          flex-col:
+          Organiza os itens do menu em coluna, um abaixo do outro.
+
+          fixed:
+          Deixa o menu fixo na tela.
+          Mesmo se o conteúdo rolar, o menu continua parado.
+
+          left-0:
+          Cola o menu no lado esquerdo.
+
+          top-0:
+          Cola o menu no topo.
+        -->
+        <aside class="w-64 min-h-screen border-r border-slate-200 flex flex-col fixed">
+
+            <!-- ========================= -->
+            <!-- LOGO -->
+            <!-- ========================= -->
+
+            <!-- 
+              Área do topo do menu, onde fica o ícone e o nome "Fintech".
+
+              h-20:
+              Altura de 5rem, geralmente 80px.
+
+              flex:
+              Coloca o ícone e o texto lado a lado.
+
+              items-center:
+              Centraliza verticalmente os itens.
+
+              gap-3:
+              Espaço entre o ícone e o texto.
+
+              px-8:
+              Padding horizontal, ou seja, espaço interno na esquerda e direita.
+
+              border-b:
+              Borda embaixo.
+
+              border-slate-100:
+              Cor bem clara para a borda inferior.
+            -->
+            <div class="h-20 flex items-center gap-3 px-8 border-b border-slate-100">
+
+                <!-- 
+                  Quadrado azul do logo.
+
+                  w-8 h-8:
+                  Largura e altura de 2rem, geralmente 32px.
+
+                  bg-blue-600:
+                  Fundo azul.
+
+                  rounded-lg:
+                  Bordas arredondadas.
+
+                  flex items-center justify-center:
+                  Centraliza o SVG dentro do quadrado.
+                -->
+                <div class="w-8 h-8 bg-blue-600 rounded-lg flex items-center justify-center">
+
+                    <!-- 
+                      SVG:
+                      Ícone desenhado diretamente no HTML.
+
+                      w-5 h-5:
+                      Tamanho do ícone.
+
+                      text-white:
+                      Cor branca aplicada no stroke por causa de currentColor.
+
+                      fill="none":
+                      O ícone não tem preenchimento interno.
+
+                      stroke="currentColor":
+                      A cor da linha usa a cor do texto atual, nesse caso branco.
+
+                      stroke-width="2":
+                      Espessura da linha.
+
+                      viewBox="0 0 24 24":
+                      Área de desenho do SVG.
+                    -->
+                    <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" stroke-width="2"
+                        viewBox="0 0 24 24">
+
+                        <!-- 
+                          rect:
+                          Desenha o quadrado/retângulo interno do ícone.
+                          x e y definem a posição.
+                          width e height definem tamanho.
+                          rx="2" arredonda os cantos.
+                        -->
+                        <rect x="4" y="4" width="16" height="16" rx="2"></rect>
+
+                        <!-- 
+                          path:
+                          Linhas internas do ícone.
+                          d é o desenho do caminho.
+                        -->
+                        <path d="M8 9h8"></path>
+                        <path d="M8 13h5"></path>
+                    </svg>
+                </div>
+
+                <!-- 
+                  Nome do sistema.
+
+                  text-lg:
+                  Tamanho de texto grande.
+
+                  font-bold:
+                  Texto em negrito.
+                -->
+                <h1 class="text-lg font-bold">
+                    Fintech
+                </h1>
+            </div>
+
+            <!-- ========================= -->
+            <!-- LINKS DO MENU -->
+            <!-- ========================= -->
+
+            <!-- 
+              nav:
+              Tag semântica para navegação.
+
+              flex-1:
+              Faz essa área ocupar todo o espaço disponível entre o logo e o usuário do rodapé.
+              Isso empurra a área do usuário para baixo.
+
+              px-4:
+              Espaço interno horizontal.
+
+              py-7:
+              Espaço interno vertical.
+
+              space-y-2:
+              Adiciona espaçamento vertical entre os links do menu.
+            -->
+            <nav class="flex-1 px-4 py-7 space-y-2">
+
+                <!-- 
+                  Link do menu.
+
+                  href="#":
+                  Link temporário. Depois você pode trocar por outra página, como metas.html.
+
+                  flex:
+                  Deixa ícone e texto lado a lado.
+
+                  items-center:
+                  Alinha ícone e texto verticalmente.
+
+                  gap-3:
+                  Espaço entre o ícone e o texto.
+
+                  px-4 py-3:
+                  Espaçamento interno do botão/link.
+
+                  rounded-xl:
+                  Borda arredondada.
+
+                  text-sm:
+                  Texto pequeno.
+
+                  text-slate-500:
+                  Cor cinza no texto e no ícone.
+
+                  hover:bg-slate-100:
+                  Quando passar o mouse, muda o fundo.
+
+                  hover:
+                  Prefixo do Tailwind para aplicar estilo no mouse em cima.
+                -->
+                <a href="#"
+                    class="flex items-center gap-3 px-4 py-3 rounded-xl text-sm text-slate-500 hover:bg-slate-100">
+
+                    <!-- 
+                      Ícone de usuário.
+                      fill="currentColor" faz o ícone usar a cor do texto do link.
+                    -->
+                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                        <path
+                            d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4Zm0 2c-2.67 0-8 1.34-8 4v2h10.5c-.32-.78-.5-1.62-.5-2.5 0-1.3.39-2.5 1.06-3.5H12Zm7 1v2h2v2h-2v2h-2v-2h-2v-2h2v-2h2Z" />
+                    </svg>
+
+                    <!-- Texto do link -->
+                    <span>Editar Perfil</span>
+                </a>
+
+                <!-- Link: Visão Geral -->
+                <a href="#"
+                    class="flex items-center gap-3 px-4 py-3 rounded-xl text-sm text-slate-500 hover:bg-slate-100">
+                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                        <path
+                            d="M11 2v20C5.95 21.5 2 17.24 2 12s3.95-9.5 9-10Zm2 0c5.05.5 9 4.76 9 10 0 2.76-1.12 5.26-2.93 7.07L13 13V2Z" />
+                    </svg>
+                    <span>Visão Geral</span>
+                </a>
+
+                <!-- Link: Receitas -->
+                <a href="#"
+                    class="flex items-center gap-3 px-4 py-3 rounded-xl text-sm text-slate-500 hover:bg-slate-100">
+                    <!-- 
+                      Ícone com stroke:
+                      fill="none" deixa sem preenchimento.
+                      stroke="currentColor" usa a cor do texto.
+                      stroke-width="2" define a espessura da linha.
+                    -->
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path d="M3 17l6-6 4 4 7-7"></path>
+                        <path d="M14 8h6v6"></path>
+                    </svg>
+                    <span>Receitas</span>
+                </a>
+
+                <!-- Link: Gastos -->
+                <a href="#"
+                    class="flex items-center gap-3 px-4 py-3 rounded-xl text-sm text-slate-500 hover:bg-slate-100">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path d="M3 7l6 6 4-4 7 7"></path>
+                        <path d="M14 16h6v-6"></path>
+                    </svg>
+                    <span>Gastos</span>
+                </a>
+
+                <!-- Link: Categorias -->
+                <a href="#"
+                    class="flex items-center gap-3 px-4 py-3 rounded-xl text-sm text-slate-500 hover:bg-slate-100">
+                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                        <path
+                            d="M12 2 3 6.5 12 11l9-4.5L12 2Zm-9 9 9 4.5 9-4.5v3l-9 4.5L3 14v-3Zm0 5 9 4.5 9-4.5v3l-9 4.5L3 19v-3Z" />
+                    </svg>
+                    <span>Categorias</span>
+                </a>
+
+                <!-- 
+                  Link ativo: Metas.
+
+                  Este é diferente dos outros porque representa a página atual.
+
+                  font-medium:
+                  Um pouco mais forte que o texto normal.
+
+                  bg-blue-50:
+                  Fundo azul bem claro.
+
+                  text-blue-600:
+                  Texto e ícone azuis.
+                -->
+                <a href="#"
+                    class="flex items-center gap-3 px-4 py-3 rounded-xl text-sm font-medium bg-blue-50 text-blue-600">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <circle cx="12" cy="12" r="9"></circle>
+                        <circle cx="12" cy="12" r="3"></circle>
+                    </svg>
+                    <span>Metas</span>
+                </a>
+
+            </nav>
+
+            <!-- ========================= -->
+            <!-- USUÁRIO NO RODAPÉ DO MENU -->
+            <!-- ========================= -->
+
+            <!-- 
+              border-t:
+              Linha superior separando o menu do usuário.
+
+              border-slate-100:
+              Cor da linha.
+
+              px-8 py-6:
+              Espaçamento interno.
+            -->
+            <div class="border-t border-slate-100 px-8 py-6">
+
+                <!-- 
+                  flex:
+                  Coloca avatar e informações lado a lado.
+
+                  items-center:
+                  Centraliza verticalmente.
+
+                  gap-3:
+                  Espaço entre avatar e texto.
+                -->
+                <div class="flex items-center gap-3">
+
+                    <!-- 
+                      Avatar com iniciais.
+
+                      w-9 h-9:
+                      Tamanho do círculo.
+
+                      rounded-full:
+                      Deixa totalmente redondo.
+
+                      bg-blue-100:
+                      Fundo azul claro.
+
+                      text-blue-600:
+                      Texto azul.
+
+                      flex items-center justify-center:
+                      Centraliza as letras "FL".
+
+                      text-sm:
+                      Texto pequeno.
+
+                      font-semibold:
+                      Seminegrito.
+                    -->
+                    <div
+                        class="w-9 h-9 rounded-full bg-blue-100 text-blue-600 flex items-center justify-center text-sm font-semibold">
+                        FL
+                    </div>
+
+                    <!-- Textos do usuário -->
+                    <div>
+                        <p class="text-sm font-semibold text-slate-900">Felipe Luis</p>
+                        <p class="text-xs text-slate-500">Plano Pro</p>
+                    </div>
+                </div>
+            </div>
+
+        </aside>
+
+        <!-- ========================= -->
+        <!-- CONTEÚDO PRINCIPAL -->
+        <!-- ========================= -->
+
+        <!-- 
+          main:
+          Conteúdo principal da página.
+
+          ml-64:
+          margin-left de 16rem, geralmente 256px.
+          Isso é necessário porque o menu lateral está fixed.
+          Sem isso, o conteúdo ficaria escondido atrás do menu.
+
+          flex-1:
+          Faz o main ocupar o restante da largura disponível.
+        -->
+        <main class="ml-64 flex-1">
+
+            <!-- ========================= -->
+            <!-- TOPO / HEADER -->
+            <!-- ========================= -->
+
+            <!-- 
+              header:
+              Topo da área principal.
+
+              h-24:
+              Altura de 6rem, geralmente 96px.
+
+              border-b:
+              Borda inferior.
+
+              border-slate-200:
+              Cor da borda.
+
+              flex:
+              Coloca texto da esquerda e botão da direita na mesma linha.
+
+              items-center:
+              Centraliza verticalmente.
+
+              justify-between:
+              Joga o primeiro bloco para a esquerda e o botão para a direita.
+
+              px-12:
+              Espaçamento interno horizontal.
+            -->
+            <header class="h-20 border-b border-slate-200 flex items-center justify-between px-12">
+                <div>
+                    <!-- 
+                      text-3xl:
+                      Título grande.
+
+                      font-bold:
+                      Negrito.
+                    -->
+                    <h2 class="text-lg font-bold leading-none lg:text-3xl"">
+                        Seus sonhos estão acontecendo
+                    </h2>
+
+                    <!-- 
+                      text-slate-500:
+                      Texto cinza.
+
+                      mt-1:
+                      Pequena margem acima.
+                    -->
+                    <p class="text-xs lg:text-base text-slate-500 mt-1">
+                        Você já conquistou 35% dos seus objetivos
+                    </p>
+                </div>
+
+                <!-- 
+                    Botão Nova Meta.
+
+                    bg-blue-600:
+                    Define o fundo azul do botão.
+
+                    text-white:
+                    Deixa o texto e o ícone brancos.
+
+                    px-5 py-3:
+                    Define o espaçamento interno do botão.
+                    px-5 aplica espaço na esquerda e direita.
+                    py-3 aplica espaço em cima e embaixo.
+
+                    rounded-lg:
+                    Arredonda os cantos do botão.
+
+                    text-sm:
+                    Define o tamanho do texto como pequeno.
+
+                    font-semibold:
+                    Deixa o texto com peso seminegrito.
+
+                    flex:
+                    Coloca o ícone SVG e o texto lado a lado.
+
+                    items-center:
+                    Alinha o ícone e o texto verticalmente no centro.
+
+                    gap-2:
+                    Cria um espaço entre o ícone e o texto.
+
+                    hover:bg-blue-900:
+                    Quando passar o mouse por cima, o fundo fica azul mais escuro.
+                -->
+
+                <button
+                    class="bg-blue-600 text-white px-5 py-3 rounded-lg text-sm font-semibold flex items-center gap-2 hover:bg-blue-900">
+
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path d="M12 5v14"></path>
+                        <path d="M5 12h14"></path>
+                    </svg>
+
+                    <span>
+                        Nova Meta
+                    </span>
+                </button>
+            </header>
+
+            <!-- ========================= -->
+            <!-- ÁREA PRINCIPAL -->
+            <!-- ========================= -->
+
+            <!-- 
+              section:
+              Agrupa o conteúdo da página.
+
+              px-12:
+              Espaçamento lateral.
+
+              py-8:
+              Espaçamento em cima e embaixo.
+            -->
+            <section class="px-12 py-8">
+
+                <!-- Título da seção de metas -->
+                <h3 class="text-2xl font-bold mb-6">
+                    Metas
+                </h3>
+
+                <!-- 
+                  GRID DE CARDS.
+
+                  grid:
+                  Ativa CSS Grid.
+
+                  grid-cols-3:
+                  Cria 3 colunas.
+
+                  gap-6:
+                  Espaço entre os cards.
+                -->
+                <div class="grid gap-6 grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 2xl:grid-cols-5">
+
+                    <!-- ========================= -->
+                    <!-- CARD 1 -->
+                    <!-- ========================= -->
+
+                    <!-- 
+                      Card da meta.
+
+                      bg-white:
+                      Fundo branco.
+
+                      border border-slate-200:
+                      Borda fina cinza clara.
+
+                      rounded-xl:
+                      Bordas arredondadas.
+
+                      overflow-hidden:
+                      Faz a imagem respeitar o arredondamento do card.
+                      Sem isso, a imagem poderia passar por cima dos cantos arredondados.
+                    -->
+                    <div class="bg-white border border-slate-200 rounded-xl overflow-hidden cursor-pointer transition-all duration-300 ease-in-out hover:scale-105 hover:shadow-lg">
+
+                        <!-- 
+                          Imagem do card.
+
+                          w-full:
+                          Ocupa toda a largura do card.
+
+                          h-40:
+                          Altura fixa da imagem.
+
+                          object-cover:
+                          Faz a imagem preencher o espaço sem distorcer.
+                          Pode cortar um pedaço da imagem para manter proporção.
+                        -->
+                        <img class="w-full h-60 object-cover"
+                            src="https://images.unsplash.com/photo-1542362567-b07e54358753?q=80&w=1200&auto=format&fit=crop"
+                            alt="Carro amarelo">
+
+                        <!-- 
+                          Conteúdo interno do card.
+
+                          p-5:
+                          Padding em todos os lados.
+                        -->
+                        <div class="p-5">
+
+                            <!-- 
+                              Cabeçalho do card.
+
+                              flex:
+                              Coloca título/prioridade à esquerda e porcentagem à direita.
+
+                              items-start:
+                              Alinha os itens pelo topo.
+
+                              justify-between:
+                              Espaça os dois blocos nas extremidades.
+                            -->
+                            <div class="flex items-start justify-between">
+                                <div>
+                                    <h4 class="font-bold text-slate-900">Comprar Carro</h4>
+
+                                    <!-- 
+                                      Badge de prioridade.
+
+                                      inline-block:
+                                      Permite aplicar padding/margem como bloco,
+                                      mas sem ocupar a linha inteira.
+
+                                      mt-2:
+                                      Margem acima.
+
+                                      px-3 py-1:
+                                      Espaçamento interno.
+
+                                      rounded-full:
+                                      Formato de pílula.
+
+                                      bg-green-100:
+                                      Fundo verde claro.
+
+                                      text-green-600:
+                                      Texto verde.
+
+                                      text-xs:
+                                      Texto bem pequeno.
+
+                                      font-medium:
+                                      Peso médio.
+                                    -->
+                                    <span
+                                        class="inline-block mt-2 px-3 py-1 rounded-full bg-green-100 text-green-600 text-xs font-medium">
+                                        Alta Prioridade
+                                    </span>
+                                </div>
+
+                                <!-- Porcentagem da meta -->
+                                <p class="text-3xl font-bold text-blue-600">50%</p>
+                            </div>
+
+                            <!-- 
+                              Valores mínimo/atual e total/objetivo.
+
+                              flex justify-between:
+                              Um valor fica à esquerda e outro à direita.
+
+                              text-xs:
+                              Texto pequeno.
+
+                              text-slate-500:
+                              Cinza.
+
+                              mt-5:
+                              Margem acima.
+                            -->
+                            <div class="flex justify-between text-xs text-slate-500 mt-5">
+                                <span>R$ 15.000</span>
+                                <span>R$ 30.000</span>
+                            </div>
+
+                            <!-- 
+                              Barra de progresso, fundo.
+
+                              w-full:
+                              Largura total.
+
+                              h-2:
+                              Altura pequena.
+
+                              bg-slate-200:
+                              Cor cinza de fundo.
+
+                              rounded-full:
+                              Arredondada.
+
+                              mt-2:
+                              Margem acima.
+                            -->
+                            <div class="w-full h-2 bg-slate-200 rounded-full mt-2">
+
+                                <!-- 
+                                  Barra preenchida.
+
+                                  h-2:
+                                  Mesma altura do fundo.
+
+                                  bg-emerald-200:
+                                  Verde claro.
+
+                                  rounded-full:
+                                  Arredondada.
+
+                                  w-1/2:
+                                  Largura de 50%.
+                                  Como a meta está em 50%, a barra fica pela metade.
+                                -->
+                                <div class="h-2 bg-emerald-200 rounded-full w-1/2"></div>
+                            </div>
+
+                            <!-- Texto final com valores da meta -->
+                            <p class="text-center font-bold mt-5">
+                                R$ 15.000 / R$ 30.000
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- CARD 2: mesma estrutura do Card 1, mudando imagem, título, prioridade, valores e progresso. -->
+                    <div class="bg-white border border-slate-200 rounded-xl overflow-hidden cursor-pointer transition-all duration-300 ease-in-out hover:scale-105 hover:shadow-lg">
+                        <img class="w-full h-60 object-cover"
+                            src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1200&auto=format&fit=crop"
+                            alt="Praia">
+
+                        <div class="p-5">
+                            <div class="flex items-start justify-between">
+                                <div>
+                                    <h4 class="font-bold text-slate-900">Fazer uma Viagem</h4>
+
+                                    <!-- Badge amarelo para prioridade média -->
+                                    <span
+                                        class="inline-block mt-2 px-3 py-1 rounded-full bg-yellow-100 text-yellow-600 text-xs font-medium">
+                                        Média Prioridade
+                                    </span>
+                                </div>
+
+                                <p class="text-3xl font-bold text-blue-600">40%</p>
+                            </div>
+
+                            <div class="flex justify-between text-xs text-slate-500 mt-5">
+                                <span>R$ 4.000</span>
+                                <span>R$ 10.000</span>
+                            </div>
+
+                            <div class="w-full h-2 bg-slate-200 rounded-full mt-2">
+                                <!-- w-[40%] é valor arbitrário do Tailwind para largura de 40%. -->
+                                <div class="h-2 bg-yellow-200 rounded-full w-[40%]"></div>
+                            </div>
+
+                            <p class="text-center font-bold mt-5">
+                                R$ 4.000 / R$ 10.000
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- CARD 3 -->
+                    <div class="bg-white border border-slate-200 rounded-xl overflow-hidden cursor-pointer transition-all duration-300 ease-in-out hover:scale-105 hover:shadow-lg">
+                        <img class="w-full h-60 object-cover"
+                            src="https://images.unsplash.com/photo-1523580846011-d3a5bc25702b?q=80&w=1200&auto=format&fit=crop"
+                            alt="Curso">
+
+                        <div class="p-5">
+                            <div class="flex items-start justify-between">
+                                <div>
+                                    <h4 class="font-bold text-slate-900">Curso de Especialização</h4>
+                                    <span
+                                        class="inline-block mt-2 px-3 py-1 rounded-full bg-green-100 text-green-600 text-xs font-medium">
+                                        Alta Prioridade
+                                    </span>
+                                </div>
+
+                                <p class="text-3xl font-bold text-blue-600">60%</p>
+                            </div>
+
+                            <div class="flex justify-between text-xs text-slate-500 mt-5">
+                                <span>R$ 3.600</span>
+                                <span>R$ 6.000</span>
+                            </div>
+
+                            <div class="w-full h-2 bg-slate-200 rounded-full mt-2">
+                                <div class="h-2 bg-emerald-200 rounded-full w-[60%]"></div>
+                            </div>
+
+                            <p class="text-center font-bold mt-5">
+                                R$ 3.600 / R$ 6.000
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- CARD 4 -->
+                    <div class="bg-white border border-slate-200 rounded-xl overflow-hidden cursor-pointer transition-all duration-300 ease-in-out hover:scale-105 hover:shadow-lg">
+                        <img class="w-full h-60 object-cover"
+                            src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=1200&auto=format&fit=crop"
+                            alt="Casa">
+
+                        <div class="p-5">
+                            <div class="flex items-start justify-between">
+                                <div>
+                                    <h4 class="font-bold text-slate-900">Reformar a Casa</h4>
+
+                                    <!-- Badge vermelho para prioridade baixa -->
+                                    <span
+                                        class="inline-block mt-2 px-3 py-1 rounded-full bg-red-100 text-red-500 text-xs font-medium">
+                                        Baixa Prioridade
+                                    </span>
+                                </div>
+
+                                <p class="text-3xl font-bold text-blue-600">20%</p>
+                            </div>
+
+                            <div class="flex justify-between text-xs text-slate-500 mt-5">
+                                <span>R$ 5.000</span>
+                                <span>R$ 25.000</span>
+                            </div>
+
+                            <div class="w-full h-2 bg-slate-200 rounded-full mt-2">
+                                <div class="h-2 bg-red-200 rounded-full w-[20%]"></div>
+                            </div>
+
+                            <p class="text-center font-bold mt-5">
+                                R$ 5.000 / R$ 25.000
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- CARD 5 -->
+                    <div class="bg-white border border-slate-200 rounded-xl overflow-hidden cursor-pointer transition-all duration-300 ease-in-out hover:scale-105 hover:shadow-lg">
+                        <img class="w-full h-60 object-cover"
+                            src="https://images.unsplash.com/photo-1579621970563-ebec7560ff3e?q=80&w=1200&auto=format&fit=crop"
+                            alt="Dinheiro">
+
+                        <div class="p-5">
+                            <div class="flex items-start justify-between">
+                                <div>
+                                    <h4 class="font-bold text-slate-900">Fundo de Emergência</h4>
+                                    <span
+                                        class="inline-block mt-2 px-3 py-1 rounded-full bg-green-100 text-green-600 text-xs font-medium">
+                                        Alta Prioridade
+                                    </span>
+                                </div>
+
+                                <p class="text-3xl font-bold text-blue-600">75%</p>
+                            </div>
+
+                            <div class="flex justify-between text-xs text-slate-500 mt-5">
+                                <span>R$ 15.000</span>
+                                <span>R$ 20.000</span>
+                            </div>
+
+                            <div class="w-full h-2 bg-slate-200 rounded-full mt-2">
+                                <div class="h-2 bg-emerald-200 rounded-full w-[75%]"></div>
+                            </div>
+
+                            <p class="text-center font-bold mt-5">
+                                R$ 15.000 / R$ 20.000
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- CARD 6 -->
+                    <div class="bg-white border border-slate-200 rounded-xl overflow-hidden cursor-pointer transition-all duration-300 ease-in-out hover:scale-105 hover:shadow-lg">
+                        <img class="w-full h-60 object-cover"
+                            src="https://images.unsplash.com/photo-1579621970795-87facc2f976d?q=80&w=1200&auto=format&fit=crop"
+                            alt="Investimentos">
+
+                        <div class="p-5">
+                            <div class="flex items-start justify-between">
+                                <div>
+                                    <h4 class="font-bold text-slate-900">Carteira de Investimentos</h4>
+                                    <span
+                                        class="inline-block mt-2 px-3 py-1 rounded-full bg-yellow-100 text-yellow-600 text-xs font-medium">
+                                        Média Prioridade
+                                    </span>
+                                </div>
+
+                                <p class="text-3xl font-bold text-blue-600">35%</p>
+                            </div>
+
+                            <div class="flex justify-between text-xs text-slate-500 mt-5">
+                                <span>R$ 17.500</span>
+                                <span>R$ 50.000</span>
+                            </div>
+
+                            <div class="w-full h-2 bg-slate-200 rounded-full mt-2">
+                                <div class="h-2 bg-yellow-200 rounded-full w-[35%]"></div>
+                            </div>
+
+                            <p class="text-center font-bold mt-5">
+                                R$ 17.500 / R$ 50.000
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- ========================= -->
+                <!-- CONQUISTAS -->
+                <!-- ========================= -->
+
+                <!-- 
+                  section mt-16:
+                  Cria uma nova seção com margem grande acima para separar dos cards.
+                -->
+                <section class="mt-16">
+                    <h3 class="text-2xl font-bold mb-6">
+                        Conquistas
+                    </h3>
+
+                    <!-- 
+                      Caixa das conquistas.
+
+                      bg-white:
+                      Fundo branco.
+
+                      border border-slate-200:
+                      Borda cinza clara.
+
+                      rounded-xl:
+                      Bordas arredondadas.
+
+                      px-10 py-8:
+                      Espaçamento interno.
+
+                      space-y-8:
+                      Espaço vertical entre cada conquista.
+                    -->
+                    <div class="bg-white border border-slate-200 rounded-xl px-10 py-8 space-y-8">
+
+                        <!-- 
+                          Item de conquista.
+
+                          flex:
+                          Coloca informações à esquerda e valor à direita.
+
+                          items-center:
+                          Centraliza verticalmente.
+
+                          justify-between:
+                          Separa os dois lados.
+                        -->
+                        <div class="flex items-center justify-between cursor-pointer rounded-lg p-3 transition-colors duration-300 hover:bg-green-100">
+
+                            <!-- Lado esquerdo: ícone + textos -->
+                            <div class="flex items-center gap-5">
+
+                                <!-- 
+                                  Círculo verde com check.
+
+                                  w-12 h-12:
+                                  Tamanho do círculo.
+
+                                  rounded-full:
+                                  Deixa redondo.
+
+                                  bg-green-100:
+                                  Fundo verde claro.
+
+                                  text-green-600:
+                                  Check verde.
+
+                                  flex items-center justify-center:
+                                  Centraliza o check.
+
+                                  text-2xl:
+                                  Deixa o check maior.
+                                -->
+                                <div
+                                    class="w-12 h-12 rounded-full bg-green-100 text-green-600 flex items-center justify-center text-2xl">
+                                    ✓
+                                </div>
+
+                                <div>
+                                    <h4 class="font-bold">Viagem para praia</h4>
+                                    <p class="text-sm text-slate-500">Concluída em Janeiro 2026</p>
+                                </div>
+                            </div>
+
+                            <!-- Valor da conquista -->
+                            <p class="text-green-600 font-bold text-lg">R$ 8.000</p>
+                        </div>
+
+                        <!-- Item 2 -->
+                        <div class="flex items-center justify-between cursor-pointer rounded-lg p-3 transition-colors duration-300 hover:bg-green-100">
+                            <div class="flex items-center gap-5">
+                                <div
+                                    class="w-12 h-12 rounded-full bg-green-100 text-green-600 flex items-center justify-center text-2xl">
+                                    ✓
+                                </div>
+
+                                <div>
+                                    <h4 class="font-bold">Novo notebook</h4>
+                                    <p class="text-sm text-slate-500">Concluída em Dezembro 2025</p>
+                                </div>
+                            </div>
+
+                            <p class="text-green-600 font-bold text-lg">R$ 5.500</p>
+                        </div>
+
+                        <!-- Item 3 -->
+                        <div class="flex items-center justify-between cursor-pointer rounded-lg p-3 transition-colors duration-300 hover:bg-green-100">
+                            <div class="flex items-center gap-5">
+                                <div
+                                    class="w-12 h-12 rounded-full bg-green-100 text-green-600 flex items-center justify-center text-2xl">
+                                    ✓
+                                </div>
+
+                                <div>
+                                    <h4 class="font-bold">Quitar dívida</h4>
+                                    <p class="text-sm text-slate-500">Concluída em Novembro 2025</p>
+                                </div>
+                            </div>
+
+                            <p class="text-green-600 font-bold text-lg">R$ 12.000</p>
+                        </div>
+
+                        <!-- Item 4 -->
+                        <div class="flex items-center justify-between cursor-pointer rounded-lg p-3 transition-colors duration-300 hover:bg-green-100">
+                            <div class="flex items-center gap-5">
+                                <div
+                                    class="w-12 h-12 rounded-full bg-green-100 text-green-600 flex items-center justify-center text-2xl">
+                                    ✓
+                                </div>
+
+                                <div>
+                                    <h4 class="font-bold">Smartphone novo</h4>
+                                    <p class="text-sm text-slate-500">Concluída em Outubro 2025</p>
+                                </div>
+                            </div>
+
+                            <p class="text-green-600 font-bold text-lg">R$ 3.200</p>
+                        </div>
+
+                        <!-- Item 5 -->
+                        <div class="flex items-center justify-between cursor-pointer rounded-lg p-3 transition-colors duration-300 hover:bg-green-100">
+                            <div class="flex items-center gap-5">
+                                <div
+                                    class="w-12 h-12 rounded-full bg-green-100 text-green-600 flex items-center justify-center text-2xl">
+                                    ✓
+                                </div>
+
+                                <div>
+                                    <h4 class="font-bold">Móveis novos</h4>
+                                    <p class="text-sm text-slate-500">Concluída em Setembro 2025</p>
+                                </div>
+                            </div>
+
+                            <p class="text-green-600 font-bold text-lg">R$ 7.800</p>
+                        </div>
+
+                    </div>
+                </section>
+
+            </section>
+
+        </main>
+
+    </div>
+
+</body>
+
+</html>
